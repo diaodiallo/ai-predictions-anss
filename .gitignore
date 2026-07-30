@@ -1,0 +1,17 @@
+
+# Keeping sensitive credential local
+.env
+
+# Python project enviroment
+venv
+
+# Keep ANSS data confidential
+data/
+!data/README.md
+models/lgb_final.pkl
+models/shap_expected_value.pkl
+models/shap_values_full.pkl
+!models/README.md
+
+# Dev tools
+Scratch/
