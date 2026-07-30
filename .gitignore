@@ -6,8 +6,10 @@
 venv
 
 # Keep ANSS data confidential
-data/
-!data/README.md
+data/clean/*
+data/predictions/*
+data/processed/*
+data/raw/*
 models/lgb_final.pkl
 models/shap_expected_value.pkl
 models/shap_values_full.pkl
